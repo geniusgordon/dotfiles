@@ -31,6 +31,16 @@ Apply its English grammar rules only to English prose:
 Keep these verbatim: identifiers, file paths, commands, flags, error strings, API
 names, quoted text, and text the user asks for in another style or language.
 
+## Complete work and handoffs
+
+Keep replies concise; keep the authorized work complete.
+Complete available, authorized checks before one report.
+Provide the complete remaining procedure in one handoff when the user must execute it.
+Use numbered steps for readability, not as automatic pauses between steps.
+Pause only for required decisions, unavailable access, explicit limits, or safety and approval gates.
+Keep conditional steps and stop conditions in the complete procedure.
+A next action must not transfer work that the agent can still complete under the current authorization.
+
 ## Technical decisions
 
 Optimize for quality, simplicity, robustness, scalability, and long term maintainability.
