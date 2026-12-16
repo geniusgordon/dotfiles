@@ -32,9 +32,9 @@ vim.opt.incsearch = true
 
 vim.opt.termguicolors = true
 
--- In an SSH session, send a yank to the local clipboard with OSC 52.
+-- Herdr panes can lack SSH_TTY; use OSC 52 for the attached client's clipboard.
 -- A paste reads the local register, because most terminals block an OSC 52 read.
-if vim.env.SSH_TTY then
+if vim.env.SSH_TTY or vim.env.HERDR_ENV == "1" then
   local osc52 = require("vim.ui.clipboard.osc52")
   local function paste()
     return vim.split(vim.fn.getreg(""), "\n")
